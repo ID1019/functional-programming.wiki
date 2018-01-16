@@ -4,5 +4,5 @@ Welcome to the functional-programming wiki!
 In order to compile all files in a directory, `cd`in that directory, open `iex` shell and run the command:
 
 ```elixir
-c(Path.wildcard("./*.ex")
+c(Path.wildcard("./*.ex"))
 ```
