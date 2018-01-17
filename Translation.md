@@ -1,0 +1,32 @@
+# State of Erlang -> Elixir translation 
+
+| Exercise | Translation | Formatting | Comments |
+|----------|:-----------:|:----------:|----------|
+| `array` | DONE | DONE | In folder `cell` |
+| `avl` | DONE | DONE | |
+| `barber` | DONE | DONE | Missing text |
+| `concurrency` | DONE | DONE | |
+| `derivative` | DONE | DONE | |
+| `dns` | DONE | | |
+| ~~`enigma`~~ | | | Original exercise is incomplete |
+| ~~`higher`~~ | | | Only text from original exercise in Haskell |
+| `huffman` | DONE | DONE | |
+| `interpreter` | DONE | DONE | |
+| `introduction` | DONE | DONE | |
+| `lambda` | DONE | DONE | |
+| `lzw` | | | |
+| `mandel` | DONE | | |
+| ~~`median`~~ | | | Only original incomplete code |
+| `morse` | DONE | DONE | |
+| `mutex` | DONE | DONE | |
+| `operational` | DONE | | |
+| `philosophers` | DONE | DONE | |
+| `recursion` | | | |
+| `server` | | | Only text |
+| `shoutcast` | | | |
+| `splay` | | | |
+| ~~`t9`~~ | | | Only text from original exercise in Haskell |
+| `tracer` | DONE | DONE | |
+| `trains` | | | Only text |
+| `transport` | | | |
+| `twothree` | DONE | | |
