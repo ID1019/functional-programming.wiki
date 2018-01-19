@@ -21,7 +21,7 @@
 | `mutex` | DONE | DONE | |
 | `operational` | DONE | | |
 | `philosophers` | DONE | DONE | |
-| `recursion` | | | |
+| `recursion` | | | Most code in Haskell, some stuff already in `introduction` |
 | `server` | | | Only text |
 | `shoutcast` | | | |
 | `splay` | | | |
