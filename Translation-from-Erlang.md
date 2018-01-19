@@ -21,12 +21,12 @@
 | `mutex` | DONE | DONE | |
 | `operational` | DONE | | |
 | `philosophers` | DONE | DONE | |
-| `recursion` | | | Most code in Haskell, some stuff already in `introduction` |
+| ~~`recursion`~~ | | | Most code in Haskell, some stuff already in `introduction` |
 | `server` | | | Only text |
 | `shoutcast` | | | |
 | `splay` | | | |
 | ~~`t9`~~ | | | Only text from original exercise in Haskell |
 | `tracer` | DONE | DONE | |
-| `trains` | | | Issues with original LaTex file |
+| ~~`trains`~~ | | | Issues with original LaTex file |
 | `transport` | | | |
 | `twothree` | DONE | DONE | |
