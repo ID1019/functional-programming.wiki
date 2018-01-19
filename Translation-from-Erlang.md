@@ -27,6 +27,6 @@
 | `splay` | | | |
 | ~~`t9`~~ | | | Only text from original exercise in Haskell |
 | `tracer` | DONE | DONE | |
-| `trains` | | | Only text |
+| `trains` | | | Issues with original LaTex file |
 | `transport` | | | |
 | `twothree` | DONE | | |
