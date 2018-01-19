@@ -22,7 +22,7 @@
 | `operational` | DONE | | |
 | `philosophers` | DONE | DONE | |
 | ~~`recursion`~~ | | | Most code in Haskell, some stuff already in `introduction` |
-| `server` | | | Only text |
+| `server` | DONE | DONE | |
 | `shoutcast` | | | |
 | `splay` | | | |
 | ~~`t9`~~ | | | Only text from original exercise in Haskell |
