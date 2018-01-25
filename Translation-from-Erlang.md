@@ -7,7 +7,7 @@
 | `barber` | DONE | DONE | Missing text |
 | `concurrency` | DONE | DONE | |
 | `derivative` | DONE | DONE | |
-| `dns` | DONE | | |
+| `dns` | DONE | DONE | |
 | ~~`enigma`~~ | | | Original exercise is incomplete |
 | ~~`higher`~~ | | | Only text from original exercise in Haskell |
 | `huffman` | DONE | DONE | |
