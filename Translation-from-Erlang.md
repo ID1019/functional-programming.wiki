@@ -24,7 +24,7 @@
 | ~~`recursion`~~ | | | Most code in Haskell, some stuff already in `introduction` |
 | `server` | DONE | DONE | |
 | `shoutcast` | | | |
-| `splay` | | | |
+| `splay` | DONE | DONE | |
 | ~~`t9`~~ | | | Only text from original exercise in Haskell |
 | `tracer` | DONE | DONE | |
 | ~~`trains`~~ | | | Issues with original LaTex file |
