@@ -14,7 +14,7 @@
 | `interpreter` | DONE | DONE | |
 | `introduction` | DONE | DONE | |
 | `lambda` | DONE | DONE | |
-| `lzw` | | | |
+| `lzw` | DONE | DONE | |
 | `mandel` | DONE | | |
 | ~~`median`~~ | | | Only original incomplete code |
 | `morse` | DONE | DONE | |
