@@ -15,7 +15,7 @@
 | `introduction` | DONE | DONE | |
 | `lambda` | DONE | DONE | |
 | `lzw` | DONE | DONE | |
-| `mandel` | DONE | | |
+| `mandel` | DONE | DONE | |
 | ~~`median`~~ | | | Only original incomplete code |
 | `morse` | DONE | DONE | |
 | `mutex` | DONE | DONE | |
