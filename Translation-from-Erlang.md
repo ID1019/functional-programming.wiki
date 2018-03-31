@@ -1,13 +1,13 @@
 # State of Erlang -> Elixir translation 
 
-| Exercise | Translation | Formatting | Comments |
-|----------|:-----------:|:----------:|----------|
-| `array` | DONE | DONE | In folder `cell` |
-| `avl` | DONE | DONE | |
-| `barber` | DONE | DONE | Missing text |
-| `concurrency` | DONE | DONE | |
-| `derivative` | DONE | DONE | |
-| `dns` | DONE | DONE | |
+| Exercise | Translation | Formatting | GitBook | Comments |
+|----------|:-----------:|:----------:|:----------:|:----------|
+| `array` | DONE | DONE | NA | In folder `cell` |
+| `avl` | DONE | DONE | todo | |
+| `barber` | DONE | DONE | NA | Missing text |
+| `concurrency` | DONE | DONE | todo | |
+| `derivative` | DONE | DONE | DONE | |
+| `dns` | DONE | DONE | todo | |
 | ~~`enigma`~~ | | | Original exercise is incomplete |
 | ~~`higher`~~ | | | Only text from original exercise in Haskell |
 | `huffman` | DONE | DONE | |
