@@ -5,7 +5,7 @@
 | `array` | DONE | DONE | NA | In folder `cell` |
 | `avl` | DONE | DONE | | |
 | `barber` | DONE | DONE | NA | Missing text |
-| `concurrency` | DONE | DONE | | |
+| `concurrency` | DONE | DONE | DONE | |
 | `derivative` | DONE | DONE | DONE | |
 | `dns` | DONE | DONE | | |
 | ~~`enigma`~~ | | | | Original exercise is incomplete |
